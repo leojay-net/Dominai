@@ -1,0 +1,25 @@
+# Build outputs
+.next/
+out/
+build/
+dist/
+
+# Dependencies
+node_modules/
+
+# Environment and config
+.env*
+next-env.d.ts
+
+# Generated files
+*.d.ts
+*.min.js
+**/*.min.js
+**/*.[hash].js
+
+# Logs and temp
+logs/
+*.log
+.DS_Store
+*.swp
+*.swo
